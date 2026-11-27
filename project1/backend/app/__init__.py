@@ -1,2 +1,0 @@
-# SkillFinder Backend Package
-
